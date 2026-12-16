@@ -1,0 +1,226 @@
+transaction_id,timestamp,customer_id,merchant_id,amount,currency,payment_method,transaction_type,channel,location,device_id,transaction_status,fraud_label,reject_reason
+T0000594,2025-01-02 12:22:35,C90016,M0023,19.68,USD,Credit Card,Purchase,Online,US,D01240-2,Approved,0,duplicate transaction_id
+T0001156,2025-01-03 16:58:34,C01421,M0176,16.76,USD,Credit Card,Purchase,Online,AU,D01421-2,Approved,0,duplicate transaction_id
+T0002007,2025-01-05 18:28:36,C00441,M0277,896.56,USD,Debit Card,Purchase,Online,US,D00441-2,Approved,0,duplicate transaction_id
+T0002070,2025-01-05 20:49:53,C00553,M0101,69.15,USD,credit card,Purchase,Mobile App,US,D00553-2,Approved,0,duplicate transaction_id
+T0003354,2025-01-09 04:58:39,C00124,M0011,137.41,USD,Debit Card,Bill Payment,In-Store,US,D00124-1,Approved,0,duplicate transaction_id
+T0003877,2025-01-10 11:25:51,C01143,M0023,31.46,USD,Debit Card,Purchase,Online,CA,D01143-1,Approved,0,duplicate transaction_id
+T0003968,2025-01-10 14:31:24,C00573,M0227,32.58,USD,Debit Card,Purchase,In-Store,US,D00573-1,Approved,0,duplicate transaction_id
+T0004450,2025-01-11 17:35:40,C01416,M0155,55.28,USD,Debit Card,Purchase,Online,UK,D01416-2,Approved,0,duplicate transaction_id
+T0005165,2025-01-13 14:27:27,C01417,M0205,8.66,USD,Credit Card,Refund,Mobile App,IN,D01417-1,Approved,0,duplicate transaction_id
+T0005180,2025-01-13 15:05:21,C01414,M0122,208.24,USD,Debit Card,Purchase,Online,US,DX02453,Approved,0,duplicate transaction_id
+T0005488,2025-01-14 11:44:56,C01180,M0017,19.24,USD,Credit Card,Purchase,Mobile App,US,D01180-1,Approved,0,duplicate transaction_id
+T0005536,2025-01-14 13:29:15,C01179,M0023,22.22,USD,Bank Transfer,Purchase,Online,US,D01179-1,Approved,0,duplicate transaction_id
+T0008142,2025-01-20 17:21:42,C01154,M0201,131.28,USD,Debit Card,Cash Withdrawal,Online,DE,DX09142,Approved,1,duplicate transaction_id
+T0009146,2025-01-23 09:34:56,C01196,M0270,94.84,USD,Credit Card,Purchase,Online,US,D01196-1,Approved,0,duplicate transaction_id
+T0009189,2025-01-23 11:22:24,C00717,M0070,1508.47,CAD,Digital Wallet,Bill Payment,Online,CA,D00717-2,Reversed,0,duplicate transaction_id
+T0010834,2025-01-27 12:26:19,C01423,M0288,101.82,USD,Debit Card,Purchase,In-Store,FR,D01423-2,Approved,0,duplicate transaction_id
+T0011731,2025-01-29 13:00:04,C00290,M0134,116.53,USD,Credit Card,Purchase,In-Store,DE,D00290-1,Approved,0,duplicate transaction_id
+T0012995,2025-02-01 14:15:57,C00906,M0227,11.56,USD,Credit Card,Purchase,Online,US,D00906-2,Reversed,0,duplicate transaction_id
+T0014196,2025-02-04 12:26:56,C01421,M0271,15.71,USD,Debit Card,Cash Withdrawal,ATM,UK,D01421-2,Approved,0,duplicate transaction_id
+T0014415,2025-02-04 21:28:15,C00804,M0125,43.37,USD,Digital Wallet,Purchase,Online,US,D00804-1,Approved,0,duplicate transaction_id
+T0014879,2025-02-06 06:58:31,C00373,M0086,43.08,USD,Bank Transfer,Purchase,In-Store,US,D00373-1,Approved,0,duplicate transaction_id
+T0016798,2025-02-10 17:15:48,C00102,M0067,61.84,USD,Credit Card,Purchase,In-Store,US,D00102-2,Approved,0,duplicate transaction_id
+T0017087,2025-02-11 12:36:49,C01269,M0032,51.21,USD,Debit Card,Purchase,Online,FR,D01269-2,Approved,0,duplicate transaction_id
+T0017088,2025-02-11 12:37:12,C00292,M0256,47.07,USD,Debit Card,Purchase,Online,AU,D00292-1,Approved,0,duplicate transaction_id
+T0017210,2025-02-11 16:59:21,C00971,M0225,31.84,USD,Credit Card,Purchase,Online,US,D00971-2,Approved,0,duplicate transaction_id
+T0017291,2025-02-11 19:36:15,C00564,M0012,46.94,USD,Digital Wallet,Purchase,In-Store,US,D00564-1,Approved,0,duplicate transaction_id
+T0017606,2025-02-12 15:50:43,C00001,M0247,236.74,USD,Debit Card,Purchase,Online,UK,DX09032,Approved,1,duplicate transaction_id
+T0018074,2025-02-13 17:57:21,C00682,M0133,32.68,USD,Credit Card,Purchase,In-Store,US,D00682-1,Approved,0,duplicate transaction_id
+T0018935,2025-02-15 19:34:23,C01306,M0257,92.53,USD,Credit Card,Refund,Online,FR,D01306-2,Approved,0,duplicate transaction_id
+T0019074,2025-02-16 10:11:09,C01241,M0009,226.61,USD,Debit Card,Purchase,In-Store,CA,D01241-1,Approved,0,duplicate transaction_id
+T0020140,2025-02-18 17:58:07,C01269,M0275,200.4,USD,Digital Wallet,Purchase,Online,DE,D01269-1,Approved,0,duplicate transaction_id
+T0020408,2025-02-19 13:08:11,C00347,M0279,32.28,USD,Debit Card,Purchase,Online,US,D00347-2,Approved,0,duplicate transaction_id
+T0020413,2025-02-19 13:16:46,C00552,M0127,322.73,USD,Credit Card,Purchase,In-Store,US,D00552-2,Approved,0,duplicate transaction_id
+T0020810,2025-02-20 12:28:56,C00821,M0225,46.24,USD,Debit Card,Purchase,Online,UK,D00821-1,Approved,0,duplicate transaction_id
+T0020897,2025-02-20 15:42:25,C01026,M0192,443.22,USD,Debit Card,Purchase,In-Store,IN,D01026-1,Approved,0,duplicate transaction_id
+T0021018,2025-02-20 20:20:45,C01182,M0286,128.07,USD,Debit Card,Purchase,In-Store,IN,D01182-1,Approved,0,duplicate transaction_id
+T0021374,2025-02-21 18:28:03,C00379,M0200,65.36,USD,Credit Card,Purchase,In-Store,CA,D00379-1,Approved,0,duplicate transaction_id
+T0021475,2025-02-22 08:01:31,C01107,M0298,12.0,USD,Credit Card,Purchase,Online,US,D01107-1,Approved,0,duplicate transaction_id
+T0022526,2025-02-24 17:35:54,C00954,M0229,198.02,USD,Credit Card,Purchase,In-Store,FR,D00954-2,Approved,0,duplicate transaction_id
+T0023117,2025-02-26 08:11:24,C01339,M0051,173.14,USD,Digital Wallet,Purchase,In-Store,CA,D01339-2,Approved,0,duplicate transaction_id
+T0023725,2025-02-27 15:53:13,C01382,M0039,50.08,USD,Digital Wallet,Purchase,Mobile App,US,D01382-2,Approved,0,duplicate transaction_id
+T0024219,2025-02-28 17:55:24,C01021,M0239,87.35,USD,Bank Transfer,Purchase,In-Store,CA,D01021-2,Approved,0,duplicate transaction_id
+T0024491,2025-03-01 12:49:42,C00920,M0123,66.23,CAD,Credit Card,Purchase,Online,CA,D00920-2,Approved,0,duplicate transaction_id
+T0025488,2025-03-03 20:14:42,C01121,M0249,41.36,USD,Debit Card,Purchase,Mobile App,DE,D01121-1,Approved,0,duplicate transaction_id
+T0025888,2025-03-04 17:56:16,C00440,M0218,32.36,USD,Credit Card,Refund,Online,IN,D00440-2,Approved,0,duplicate transaction_id
+T0026345,2025-03-05 20:36:13,C01387,M0057,75.86,USD,Digital Wallet,Purchase,In-Store,IN,D01387-2,Approved,0,duplicate transaction_id
+T0027337,2025-03-08 10:47:48,C00610,M0205,30.71,USD,Debit Card,Purchase,In-Store,US,D00610-1,Approved,0,duplicate transaction_id
+T0027610,2025-03-08 21:15:17,C01229,M0216,22.61,USD,Credit Card,Purchase,In-Store,US,D01229-2,Approved,0,duplicate transaction_id
+T0027680,2025-03-09 07:33:30,C01110,M0205,21.82,USD,Bank Transfer,Bill Payment,Mobile App,CA,D01110-1,Approved,0,duplicate transaction_id
+T0027813,2025-03-09 13:46:01,C01247,M0035,26.73,CAD,debit card,Bill Payment,In-Store,CA,D01247-2,Declined,0,duplicate transaction_id
+T0029569,2025-03-13 17:20:26,C00916,M0229,535.91,USD,Digital Wallet,Purchase,Online,US,D00916-1,Approved,0,duplicate transaction_id
+T0029965,2025-03-14 16:14:26,C01458,M0103,51.82,USD,Credit Card,Purchase,In-Store,DE,D01458-1,Approved,0,duplicate transaction_id
+T0030193,2025-03-15 09:32:33,C01439,M0169,179.42,GBP,Credit Card,Purchase,Mobile App,UK,D01439-2,Declined,0,duplicate transaction_id
+T0031129,2025-03-17 13:34:58,C01054,M0077,28.56,USD,Debit Card,Purchase,Mobile App,UK,D01054-1,Approved,0,duplicate transaction_id
+T0032132,2025-03-19 20:45:32,C00278,M0144,140.33,USD,CREDIT CARD,Purchase,Mobile App,US,D00278-2,Approved,0,duplicate transaction_id
+T0032620,2025-03-21 05:53:08,C01001,M0076,184.16,USD,Bank Transfer,Cash Withdrawal,ATM,CA,D01001-1,Approved,0,duplicate transaction_id
+T0032791,2025-03-21 13:13:42,C01169,M0120,39.57,USD,Debit Card,Purchase,In-Store,DE,D01169-1,Approved,0,duplicate transaction_id
+T0033004,2025-03-21 20:50:22,C01041,M0298,73.47,USD,Digital Wallet,Purchase,In-Store,UK,D01041-1,Approved,0,duplicate transaction_id
+T0033349,2025-03-22 18:59:49,C01147,M0223,49.77,GBP,Credit Card,Purchase,Online,UK,DX01500,Approved,0,duplicate transaction_id
+T0033364,2025-03-22 19:40:56,C01424,M0036,528.8,USD,Debit Card,Purchase,In-Store,US,D01424-2,Approved,0,duplicate transaction_id
+T0033960,2025-03-24 10:31:54,C01364,M0041,124.74,USD,Credit Card,Purchase,In-Store,IN,D01364-2,Approved,0,duplicate transaction_id
+T0034400,2025-03-25 11:39:52,C00800,M0128,51.2,EUR,Credit Card,Purchase,In-Store,DE,D00800-1,Reversed,0,duplicate transaction_id
+T0034947,2025-03-26 15:56:42,C01327,M0206,53.56,EUR,Credit Card,Purchase,Mobile App,DE,D01327-2,Approved,0,duplicate transaction_id
+T0035002,2025-03-26 17:51:13,C00534,M0069,525.41,USD,debit card,Purchase,Online,DE,DX09115,Declined,1,duplicate transaction_id
+T0035920,2025-03-28 20:09:24,C01342,M0296,299.02,USD,Credit Card,Purchase,Online,US,D01342-1,Approved,0,duplicate transaction_id
+T0036360,2025-03-29 19:56:40,C01393,M0272,22.64,USD,Digital Wallet,Purchase,Online,US,D01393-2,Approved,0,duplicate transaction_id
+T0037028,2025-03-31 12:48:41,C00726,M0298,31.9,USD,Debit Card,Purchase,In-Store,DE,D00726-2,Approved,0,duplicate transaction_id
+T0037315,2025-04-01 08:43:37,C00258,M0229,108.74,USD,Debit Card,Purchase,Mobile App,US,D00258-2,Approved,0,duplicate transaction_id
+T0037435,2025-04-01 12:46:01,C01285,M0225,12.9,USD,Debit Card,Purchase,Online,CA,D01285-1,Approved,0,duplicate transaction_id
+T0037527,2025-04-01 16:10:28,C01308,M0124,68.15,USD,Digital Wallet,Purchase,ONLINE,US,D01308-2,Approved,0,duplicate transaction_id
+T0037914,2025-04-02 13:31:31,C00230,M0089,57.99,USD,Debit Card,Purchase,Online,IN,D00230-2,Approved,0,duplicate transaction_id
+T0039098,2025-04-05 09:39:56,C01005,M0009,26.67,USD,Debit Card,Purchase,In-Store,US,D01005-2,Approved,0,duplicate transaction_id
+T0040318,2025-04-08 06:13:12,C01309,M0056,51.6,USD,Credit Card,Purchase,Online,UK,D01309-1,Approved,0,duplicate transaction_id
+T0040826,2025-04-09 09:43:29,C00549,M0288,137.98,USD,Digital Wallet,Purchase,Online,US,DX02824,Approved,0,duplicate transaction_id
+T0041050,2025-04-09 17:55:24,C01083,M0228,28.44,USD,Digital Wallet,Bill Payment,ONLINE,CA,D01083-1,Approved,0,duplicate transaction_id
+T0041543,2025-04-11 00:07:37,C01339,M0051,76.79,CAD,Debit Card,Purchase,Online,CA,D01339-1,Approved,0,duplicate transaction_id
+T0042555,2025-04-13 13:16:08,C01421,M0288,176.96,USD,Debit Card,Bill Payment,Online,SG,DX09009,Declined,1,duplicate transaction_id
+T0042883,2025-04-14 09:43:05,C00144,M0214,86.41,USD,Digital Wallet,Purchase,Online,US,D00144-2,Approved,0,duplicate transaction_id
+T0043799,2025-04-16 13:12:51,C01032,M0207,199.2,GBP,Credit Card,Purchase,Online,UK,D01032-1,Approved,0,duplicate transaction_id
+T0044054,2025-04-16 22:51:27,C01223,M0223,121.16,INR,Credit Card,Purchase,Online,IN,DX09145,Declined,1,duplicate transaction_id
+T0045881,2025-04-21 11:31:05,C00253,M0203,22.32,USD,Credit Card,Purchase,Online,FR,D00253-1,Approved,0,duplicate transaction_id
+T0045885,2025-04-21 11:32:31,C00358,M0178,47.3,USD,Credit Card,Purchase,Online,US,D00358-1,Approved,0,duplicate transaction_id
+T0046018,2025-04-21 16:17:44,C00332,M0299,499.67,INR,Digital Wallet,Purchase,Mobile App,IN,D00332-2,Approved,0,duplicate transaction_id
+T0046773,2025-04-23 12:51:19,C00225,M0221,15.17,USD,Debit Card,Purchase,In-Store,CA,D00225-1,Approved,0,duplicate transaction_id
+T0047192,2025-04-24 13:33:46,C00316,M0064,335.73,USD,Debit Card,Refund,Online,US,D00316-1,Approved,0,duplicate transaction_id
+T0048255,2025-04-27 06:09:12,C00066,M0116,261.76,USD,Bank Transfer,Purchase,Online,SG,D00066-2,Approved,0,duplicate transaction_id
+T0049867,2025-04-30 20:53:43,C01336,M0294,20.24,AUD,Credit Card,Refund,Online,AU,D01336-1,Approved,0,duplicate transaction_id
+T0050566,2025-05-02 14:05:57,C00638,M0197,59.19,USD,Debit Card,Purchase,In-Store,CA,D00638-1,Approved,0,duplicate transaction_id
+T0050811,2025-05-03 07:18:42,C01436,M0116,71.84,USD,Digital Wallet,Purchase,In-Store,US,D01436-1,Approved,0,duplicate transaction_id
+T0052517,2025-05-07 11:56:16,C01496,M0202,224.14,USD,Credit Card,Purchase,Online,UK,D01496-2,Approved,0,duplicate transaction_id
+T0052980,2025-05-08 13:54:28,C00816,M0254,425.84,USD,Credit Card,Purchase,Online,UK,D00816-1,Approved,0,duplicate transaction_id
+T0053230,2025-05-09 07:32:37,C00132,M0032,30.03,USD,Credit Card,Purchase,In-Store,US,D00132-2,Approved,0,duplicate transaction_id
+T0053823,2025-05-10 14:32:09,C00227,M0174,72.53,USD,Credit Card,Purchase,In-Store,FR,D00227-2,Approved,0,duplicate transaction_id
+T0054129,2025-05-11 11:47:30,C00952,M0211,564.63,USD,Debit Card,Cash Withdrawal,ATM,US,D00952-2,Approved,0,duplicate transaction_id
+T0054764,2025-05-12 20:18:48,C00107,M0108,16.84,USD,Credit Card,Purchase,In-Store,AU,D00107-1,Approved,0,duplicate transaction_id
+T0054800,2025-05-12 23:29:44,C00684,M0225,27.02,USD,Digital Wallet,Bill Payment,Online,SG,D00684-1,Approved,0,duplicate transaction_id
+T0054882,2025-05-13 09:42:39,C00278,M0265,33.97,USD,Credit Card,Purchase,Online,US,D00278-1,Approved,0,duplicate transaction_id
+T0054942,2025-05-13 11:57:10,C00248,M0124,225.3,USD,Credit Card,Cash Withdrawal,ATM,US,D00248-1,Approved,0,duplicate transaction_id
+T0055301,2025-05-14 09:55:35,C00128,M0176,51.95,USD,Digital Wallet,Purchase,Mobile App,DE,D00128-2,Approved,0,duplicate transaction_id
+T0055311,2025-05-14 10:04:37,C01208,M0136,68.45,USD,Digital Wallet,Purchase,Online,US,D01208-2,Approved,0,duplicate transaction_id
+T0055655,2025-05-15 08:09:06,C00467,M0072,94.2,AUD,Credit Card,Purchase,Mobile App,AU,D00467-1,Approved,0,duplicate transaction_id
+T0055724,2025-05-15 10:37:53,C00823,M0275,82.91,USD,Credit Card,Purchase,Online,DE,D00823-2,Approved,0,duplicate transaction_id
+T0056174,2025-05-16 11:17:19,C00175,M0086,437.7,USD,Debit Card,Purchase,In-Store,SG,D00175-1,Approved,0,duplicate transaction_id
+T0056257,2025-05-16 14:20:17,C00552,M0057,30.32,USD,Credit Card,Purchase,Mobile App,US,D00552-1,Approved,0,duplicate transaction_id
+T0056911,2025-05-18 06:48:31,C00662,M0159,70.85,USD,Debit Card,Purchase,In-Store,US,D00662-2,Approved,0,duplicate transaction_id
+T0057053,2025-05-18 12:39:02,C00795,M0124,202.91,USD,Credit Card,Purchase,IN-STORE,US,D00795-2,Approved,0,duplicate transaction_id
+T0057440,2025-05-19 12:47:35,C00332,M0120,15.88,USD,Debit Card,Bill Payment,Online,IN,D00332-1,Approved,0,duplicate transaction_id
+T0057612,2025-05-19 18:45:32,C01216,M0132,8.7,USD,Bank Transfer,Purchase,Online,IN,D01216-1,Approved,0,duplicate transaction_id
+T0058561,2025-05-22 07:33:43,C00273,M0277,475.76,USD,Debit Card,Purchase,In-Store,US,D00273-2,Approved,0,duplicate transaction_id
+T0058809,2025-05-22 16:48:03,C00634,M0104,662.79,EUR,Credit Card,Purchase,Online,FR,D00634-1,Approved,0,duplicate transaction_id
+T0059249,2025-05-23 17:14:45,C00124,M0207,29.34,USD,Credit Card,Purchase,Online,US,D00124-1,Approved,0,duplicate transaction_id
+T0059749,2025-05-24 21:14:54,C01140,M0119,47.01,USD,Bank Transfer,Purchase,In-Store,US,D01140-2,Approved,0,duplicate transaction_id
+T0059911,2025-05-25 12:09:29,C00707,M0118,323.35,USD,Credit Card,Purchase,In-Store,US,D00707-1,Approved,0,duplicate transaction_id
+T0061114,2025-05-28 12:52:48,C00458,M0014,190.61,USD,Credit Card,Purchase,In-Store,UK,D00458-1,Approved,0,duplicate transaction_id
+T0061213,2025-05-28 16:09:51,C00487,M0268,46.78,USD,Debit Card,Refund,MOBILE APP,UK,D00487-1,Approved,0,duplicate transaction_id
+T0063094,2025-06-02 06:41:51,C01127,M0094,128.07,USD,Debit Card,Purchase,Mobile App,US,D01127-1,Approved,0,duplicate transaction_id
+T0063325,2025-06-02 16:08:56,C00902,M0202,142.49,USD,Credit Card,Purchase,In-Store,UK,D00902-2,Approved,0,duplicate transaction_id
+T0063512,2025-06-03 07:22:03,C00486,M0170,63.95,USD,Debit Card,Bill Payment,In-Store,IN,D00486-2,Approved,0,duplicate transaction_id
+T0063802,2025-06-03 18:41:11,C00030,M0294,19.93,USD,Credit Card,Purchase,Mobile App,US,D00030-2,Declined,0,duplicate transaction_id
+T0063911,2025-06-04 08:02:01,C00124,M0227,12.95,USD,Bank Transfer,Purchase,In-Store,US,D00124-2,Approved,0,duplicate transaction_id
+T0064524,2025-06-05 16:38:37,C01030,M0039,7.1,USD,Debit Card,Bill Payment,In-Store,US,D01030-2,Approved,0,duplicate transaction_id
+T0065305,2025-06-07 14:10:12,C01047,M0088,79.01,USD,Bank Transfer,Purchase,In-Store,US,D01047-2,Approved,0,duplicate transaction_id
+T0065935,2025-06-08 22:21:11,C00258,M0095,18.94,USD,Bank Transfer,Purchase,Online,US,D00258-2,Approved,0,duplicate transaction_id
+T0066090,2025-06-09 11:49:08,C00738,M0147,18.07,USD,debit card,Purchase,Online,UK,D00738-2,Approved,0,duplicate transaction_id
+T0066310,2025-06-09 19:20:17,C00769,M0060,32.01,USD,Debit Card,Purchase,Mobile App,AU,D00769-2,Approved,0,duplicate transaction_id
+T0067352,2025-06-12 12:43:31,C00492,M0144,266.14,USD,Credit Card,Purchase,Online,UK,D00492-1,Approved,0,duplicate transaction_id
+T0067560,2025-06-12 20:02:08,C00263,M0241,131.43,EUR,Bank Transfer,Purchase,In-Store,DE,D00263-1,Approved,0,duplicate transaction_id
+T0067690,2025-06-13 09:07:00,C00664,M0260,48.72,USD,Debit Card,Refund,Online,US,D00664-2,Approved,0,duplicate transaction_id
+T0067762,2025-06-13 11:46:15,C00400,M0289,13.36,INR,Credit Card,Bill Payment,Mobile App,IN,D00400-1,Approved,0,duplicate transaction_id
+T0067777,2025-06-13 12:13:35,C01068,M0033,35.97,USD,Debit Card,Purchase,Online,US,D01068-1,Approved,0,duplicate transaction_id
+T0067805,2025-06-13 13:00:03,C01052,M0109,24.9,EUR,Bank Transfer,Purchase,In-Store,DE,D01052-2,Approved,0,duplicate transaction_id
+T0068217,2025-06-14 13:50:39,C00781,M0215,53.01,USD,Credit Card,Purchase,In-Store,US,D00781-2,Approved,0,duplicate transaction_id
+T0068248,2025-06-14 15:03:46,C00324,M0278,115.11,USD,Debit Card,Purchase,Online,IN,D00324-1,Approved,0,duplicate transaction_id
+T0068483,2025-06-15 09:29:07,C01469,M0046,48.77,USD,Digital Wallet,Purchase,Online,US,D01469-2,Approved,0,duplicate transaction_id
+T0069274,2025-06-17 02:05:50,C01033,M0003,136.72,USD,debit card,Purchase,In-Store,IN,D01033-2,Approved,0,duplicate transaction_id
+T0070240,2025-06-19 11:24:46,C00767,M0048,597.05,USD,Credit Card,Purchase,In-Store,DE,D00767-2,Approved,0,duplicate transaction_id
+T0070378,2025-06-19 17:10:16,C00803,M0235,85.37,USD,Debit Card,Purchase,Online,US,D00803-1,Declined,0,duplicate transaction_id
+T0070699,2025-06-20 12:54:50,C01331,M0116,122.42,USD,Credit Card,Purchase,In-Store,US,D01331-2,Approved,0,duplicate transaction_id
+T0070940,2025-06-21 05:16:52,C00733,M0166,19.97,USD,bank transfer,Purchase,Mobile App,AU,D00733-1,Approved,0,duplicate transaction_id
+T0071139,2025-06-21 14:33:10,C00029,M0094,351.82,USD,Credit Card,Purchase,Online,US,D00029-2,Approved,0,duplicate transaction_id
+T0071827,2025-06-23 11:03:18,C00396,M0155,45.5,USD,Debit Card,Purchase,In-Store,US,D00396-2,Approved,0,duplicate transaction_id
+T0071914,2025-06-23 13:38:42,C00782,M0027,267.42,USD,Debit Card,Purchase,Online,SG,D00782-2,Approved,0,duplicate transaction_id
+T0072439,2025-06-24 17:39:18,C00316,M0266,725.45,USD,Debit Card,Purchase,Online,US,D00316-2,Approved,0,duplicate transaction_id
+T0072841,2025-06-25 16:20:18,C00172,M0242,96.6,USD,Debit Card,Purchase,In-Store,FR,D00172-2,Approved,0,duplicate transaction_id
+T0072966,2025-06-25 21:43:37,C00395,M0166,21.93,USD,Debit Card,Purchase,Online,CA,D00395-2,Approved,0,duplicate transaction_id
+T0073073,2025-06-26 10:13:58,C00896,M0284,159.15,USD,Credit Card,Purchase,In-Store,UK,D00896-2,Approved,0,duplicate transaction_id
+T0073172,2025-06-26 14:32:19,C00242,M0284,33.1,USD,Debit Card,Purchase,In-Store,AU,D00242-2,Approved,0,duplicate transaction_id
+T0073567,2025-06-27 14:16:10,C00192,M0089,29.97,USD,Bank Transfer,Purchase,In-Store,UK,D00192-2,Approved,0,duplicate transaction_id
+T0074122,2025-06-28 19:16:16,C00088,M0106,87.87,USD,Digital Wallet,Purchase,online,US,D00088-1,Declined,0,duplicate transaction_id
+T0074443,2025-06-29 15:56:09,C00646,M0175,161.53,USD,Credit Card,Purchase,Online,US,D00646-1,Declined,0,duplicate transaction_id
+T0000195,2025-01-01 13:14:09,C00216,M0128,-150.73,USD,Digital Wallet,Purchase,Online,AU,D00216-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0001581,2025-01-04 18:52:20,C01329,M0010,-647.4,USD,Credit Card,Purchase,Online,CA,D01329-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0002526,2025-01-07 00:00:58,C00996,M0266,-347.44,USD,Debit Card,Purchase,Online,FR,D00996-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0003100,2025-01-08 12:50:44,C00324,M0249,-13.0,USD,Bank Transfer,Purchase,In-Store,IN,D00324-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0003266,2025-01-08 18:56:53,C00786,M0040,-25.38,USD,Bank Transfer,Bill Payment,In-Store,AU,D00786-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0005693,2025-01-14 18:34:18,C00015,M0137,-63.49,USD,Credit Card,Purchase,Online,US,D00015-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0006088,2025-01-15 18:56:01,C01403,M0288,0.0,USD,Credit Card,Purchase,In-Store,IN,D01403-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0006320,2025-01-16 12:34:11,C00521,M0232,-198.25,USD,Debit Card,Bill Payment,Online,US,D00521-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0006798,2025-01-17 13:47:38,C00271,M0276,0.0,USD,Credit Card,Bill Payment,Online,DE,D00271-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0008341,2025-01-21 09:51:29,C00665,M0018,-501.73,USD,Debit Card,Purchase,In-Store,SG,D00665-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0010931,2025-01-27 16:02:37,C00720,M0049,-195.01,USD,Debit Card,Bill Payment,In-Store,US,D00720-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0011605,2025-01-29 08:39:02,C01197,M0160,-58.89,USD,Debit Card,Purchase,Mobile App,US,D01197-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0014792,2025-02-05 20:14:31,C01009,M0205,-30.58,USD,Digital Wallet,Purchase,Online,AU,D01009-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0016796,2025-02-10 17:09:47,C00268,M0101,0.0,USD,Credit Card,Purchase,In-Store,CA,D00268-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0017483,2025-02-12 11:20:32,C00879,M0009,-42.25,USD,Debit Card,Purchase,Online,US,D00879-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0018107,2025-02-13 19:08:02,C01217,M0281,-16.57,USD,Debit Card,Purchase,Online,US,D01217-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0022692,2025-02-25 08:49:35,C01236,M0060,-45.43,USD,Credit Card,Purchase,In-Store,AU,D01236-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0024863,2025-03-02 11:49:42,C00066,M0020,-298.97,USD,Debit Card,Purchase,Online,SG,D00066-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0024898,2025-03-02 13:21:35,C01196,M0276,-29.56,USD,Bank Transfer,Purchase,Online,US,D01196-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0026602,2025-03-06 13:59:42,C00884,M0076,0.0,USD,Debit Card,Purchase,In-Store,DE,D00884-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0028575,2025-03-11 11:08:23,C01426,M0008,0.0,USD,Debit Card,Purchase,In-Store,UK,D01426-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0029857,2025-03-14 12:53:29,C01326,M0010,0.0,USD,Credit Card,Purchase,Mobile App,US,DX01431,Approved,0,invalid amount (<= 0 or non-numeric)
+T0030219,2025-03-15 10:30:24,C01281,M0276,0.0,USD,Credit Card,Purchase,Mobile App,FR,D01281-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0033459,2025-03-23 07:42:14,C00049,M0225,0.0,USD,Credit Card,Purchase,Online,IN,D00049-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0035364,2025-03-27 15:56:50,C00984,M0179,0.0,USD,Credit Card,Purchase,In-Store,UK,D00984-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0035423,2025-03-27 17:54:38,C01463,M0208,0.0,USD,Bank Transfer,Cash Withdrawal,ATM,US,D01463-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0036323,2025-03-29 18:19:53,C00541,M0256,0.0,USD,Credit Card,Refund,In-Store,IN,D00541-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0038601,2025-04-04 06:56:11,C00236,M0036,0.0,USD,Debit Card,Purchase,Online,US,D00236-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0039221,2025-04-05 13:58:42,C00413,M0127,0.0,USD,Credit Card,Purchase,Online,DE,DX09009,Approved,1,invalid amount (<= 0 or non-numeric)
+T0040840,2025-04-09 10:14:05,C01117,M0282,0.0,USD,Debit Card,Purchase,In-Store,UK,D01117-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0042522,2025-04-13 12:32:38,C00532,M0124,-75.51,USD,Credit Card,Purchase,In-Store,DE,D00532-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0043017,2025-04-14 14:47:05,C01188,M0229,0.0,USD,Digital Wallet,Purchase,In-Store,US,D01188-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0043586,2025-04-15 21:53:00,C00347,M0083,0.0,USD,Digital Wallet,Purchase,Online,US,D00347-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0043723,2025-04-16 10:53:00,C01289,M0120,0.0,INR,Debit Card,Purchase,Online,IN,D01289-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0047764,2025-04-25 18:46:33,C01193,M0286,0.0,USD,Credit Card,Purchase,In-Store,SG,D01193-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0052968,2025-05-08 13:30:25,C01211,M0232,0.0,USD,Credit Card,Refund,Online,CA,D01211-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0056905,2025-05-18 06:25:06,C00131,M0282,0.0,EUR,Bank Transfer,Purchase,In-Store,DE,D00131-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0057950,2025-05-20 15:55:59,C00673,M0011,-1525.18,USD,Credit Card,Refund,Online,DE,D00673-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0064322,2025-06-05 08:29:35,C01248,M0131,-80.29,USD,Credit Card,Purchase,Online,US,D01248-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0064508,2025-06-05 16:08:09,C00882,M0255,-139.01,USD,Debit Card,Purchase,Online,US,D00882-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0064799,2025-06-06 12:31:08,C01190,M0013,-60.6,USD,Credit Card,Purchase,Mobile App,US,D01190-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0065844,2025-06-08 17:35:15,C00766,M0030,0.0,USD,Credit Card,Purchase,In-Store,US,D00766-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0066517,2025-06-10 11:27:36,C00514,M0289,-87.71,USD,Debit Card,Purchase,In-Store,IN,D00514-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0066961,2025-06-11 12:44:04,C00291,M0148,-5.24,USD,Credit Card,Bill Payment,Online,CA,D00291-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0067565,2025-06-12 20:12:05,C00358,M0100,0.0,USD,Debit Card,Purchase,In-Store,US,D00358-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0068080,2025-06-14 08:34:24,C01341,M0201,0.0,USD,Credit Card,Bill Payment,In-Store,IN,D01341-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0069954,2025-06-18 15:55:56,C00248,M0096,-23.83,USD,Credit Card,Purchase,In-Store,US,DX00561,Approved,0,invalid amount (<= 0 or non-numeric)
+T0070805,2025-06-20 16:36:10,C01278,M0037,0.0,USD,Debit Card,Purchase,Mobile App,US,D01278-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0071071,2025-06-21 12:03:20,C00471,M0067,0.0,USD,Debit Card,Purchase,Online,IN,D00471-2,Approved,0,invalid amount (<= 0 or non-numeric)
+T0074361,2025-06-29 12:58:36,C01428,M0010,-954.96,USD,Debit Card,Refund,Online,IN,D01428-1,Approved,0,invalid amount (<= 0 or non-numeric)
+T0000594,2025-01-02 12:22:35,C90016,M0023,19.68,USD,Credit Card,Purchase,Online,US,D01240-2,Approved,0,orphan customer_id
+T0002207,2025-01-06 10:37:34,C90022,M0009,94.57,USD,Debit Card,Purchase,Online,FR,D00127-2,Approved,0,orphan customer_id
+T0006303,2025-01-16 12:02:03,C90007,M0239,81.33,USD,Debit Card,Cash Withdrawal,ATM,SG,D01207-2,Approved,0,orphan customer_id
+T0006538,2025-01-16 20:30:20,C90013,M0257,78.05,USD,Credit Card,Purchase,In-Store,CA,D00808-1,Approved,0,orphan customer_id
+T0011473,2025-01-28 19:02:55,C90021,M0215,34.41,CAD,Credit Card,Cash Withdrawal,ATM,CA,D00356-2,Approved,0,orphan customer_id
+T0011613,2025-01-29 08:55:21,C90008,M0012,20.74,INR,Credit Card,Refund,Online,IN,D00160-2,Approved,0,orphan customer_id
+T0012097,2025-01-30 11:07:37,C90009,M0114,18.26,USD,Credit Card,Purchase,Mobile App,UK,D00313-2,Approved,0,orphan customer_id
+T0016177,2025-02-09 09:32:27,C90001,M0017,29.08,USD,Debit Card,Purchase,In-Store,US,D00819-2,Approved,0,orphan customer_id
+T0022091,2025-02-23 16:21:09,C90003,M0075,450.02,USD,Digital Wallet,Purchase,In-Store,IN,D00832-2,Approved,0,orphan customer_id
+T0022648,2025-02-25 06:41:44,C90006,M0227,23.93,EUR,Debit Card,Purchase,Online,US,DX09186,Approved,1,orphan customer_id
+T0027866,2025-03-09 16:00:54,C90015,M0060,99.24,USD,Credit Card,Purchase,Online,SG,D01261-1,Approved,0,orphan customer_id
+T0033651,2025-03-23 13:50:16,C90017,M0206,30.74,USD,Bank Transfer,Purchase,In-Store,AU,D00973-2,Approved,0,orphan customer_id
+T0034790,2025-03-26 11:11:41,C90024,M0222,32.67,USD,Debit Card,Purchase,Online,IN,D00647-1,Approved,0,orphan customer_id
+T0040188,2025-04-07 17:23:00,C90019,M0185,64.78,USD,Credit Card,Purchase,Mobile App,IN,D00944-1,Approved,0,orphan customer_id
+T0044292,2025-04-17 14:59:24,C90011,M0290,242.2,USD,Debit Card,Purchase,In-Store,FR,D00091-1,Approved,0,orphan customer_id
+T0046212,2025-04-22 06:26:46,C90012,M0009,106.67,USD,Debit Card,Purchase,In-Store,IN,D01337-1,Approved,0,orphan customer_id
+T0047104,2025-04-24 10:58:48,C90025,M0119,9.7,USD,Credit Card,Bill Payment,Online,US,D00900-2,Approved,0,orphan customer_id
+T0051857,2025-05-05 15:43:39,C90010,M0014,681.97,USD,Debit Card,Purchase,Online,CA,D01097-1,Approved,0,orphan customer_id
+T0052822,2025-05-08 08:18:34,C90004,M0065,252.78,USD,Credit Card,Purchase,Mobile App,IN,D00806-1,Approved,0,orphan customer_id
+T0058249,2025-05-21 11:51:41,C90002,M0206,88.29,USD,Digital Wallet,Purchase,Online,US,D00045-1,Approved,0,orphan customer_id
+T0058300,2025-05-21 13:16:41,C90020,M0125,142.52,USD,Debit Card,Purchase,Online,DE,D01069-1,Approved,0,orphan customer_id
+T0058780,2025-05-22 15:44:52,C90005,M0163,19.03,USD,Debit Card,Purchase,Online,FR,D00681-1,Approved,0,orphan customer_id
+T0061721,2025-05-29 19:36:28,C90023,M0048,229.6,USD,Debit Card,Purchase,Online,US,D00431-1,Approved,0,orphan customer_id
+T0066721,2025-06-10 17:56:01,C90014,M0034,61.9,USD,Credit Card,Purchase,Online,US,D01116-1,Declined,0,orphan customer_id
+T0070826,2025-06-20 17:25:59,C90018,M0104,987.05,USD,Credit Card,Purchase,In-Store,US,D00825-1,Approved,0,orphan customer_id

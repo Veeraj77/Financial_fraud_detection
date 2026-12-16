@@ -1,0 +1,32 @@
+# Security & Credentials
+.env
+*.env
+*.pem
+*.key
+
+# Virtual Environments & Binaries
+.venv/
+venv/
+env/
+
+# Python Bytecode & Test Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local Output Images & Caches
+outputs/
+
+# Large Datasets (Reproduced on demand via src/generate_data.py)
+data/raw/raw_transactions.csv
+data/processed/clean_transactions.csv
+data/processed/featured_transactions.csv
+data/processed/scored_transactions.csv
+data/processed/model_predictions.csv
+
+# OS & Editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.tmp.*
